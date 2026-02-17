@@ -1,0 +1,21 @@
+{
+  "name": "proya",
+  "version": "1.0.0",
+  "description": "a project management tools for beginner",
+  "keywords": [
+    "backend",
+    "api",
+    "creation"
+  ],
+  "license": "ISC",
+  "author": "yash vardhan singh",
+
+  "main": "index.js",
+  "type": "module",
+  
+  
+  
+  "scripts": {
+    "dev": "node index.js"
+  }
+}
